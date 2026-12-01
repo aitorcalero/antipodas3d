@@ -3,7 +3,7 @@
   "version": "0.1",
   "generatedAt": "2026-12-01T14:08:53.154Z",
   "title": "Antípodas 3D / Antipodes 3D",
-  "authMode": "public",
+  "authMode": "oauth",
   "entry": "index.html",
   "sourceAppPath": "outputs/apps/2026-12-01T14-05-35-dce989dc-014e-4b04-ba35-1ff237be2c30/index.html",
   "files": {
@@ -11,5 +11,8 @@
     "map": "scene.json",
     "runtime": "app.js",
     "auth": "standalone-auth.js"
-  }
+  },
+  "portalUrl": "https://www.arcgis.com",
+  "appId": "Z0uGnl9Gtqe5HngT",
+  "deploymentUrl": "https://aitorcalero.github.io/antipodas3d/"
 }

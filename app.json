@@ -145,6 +145,13 @@
         "type": "basemapGallery",
         "slot": "top-right",
         "config": {}
+      },
+      {
+        "id": "location-search",
+        "type": "search",
+        "slot": "top-left",
+        "title": "Buscar ubicación / Search location",
+        "config": {}
       }
     ],
     "interactions": [],

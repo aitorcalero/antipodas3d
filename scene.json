@@ -3,17 +3,26 @@
   "baseMap": {
     "baseMapLayers": [
       {
-        "id": "satellite-base-layer",
+        "id": "hybrid-base-layer",
         "showLegend": false,
         "opacity": 1,
         "title": "World Imagery",
         "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
         "visibility": true,
         "layerType": "ArcGISTiledMapServiceLayer"
+      },
+      {
+        "id": "hybrid-reference-layer",
+        "opacity": 1,
+        "title": "Hybrid Reference Layer",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/30d6b8271e1849cd9c3042060001f425/resources/styles/root.json",
+        "isReference": true
       }
     ],
-    "id": "satellite",
-    "title": "Imágenes",
+    "id": "hybrid",
+    "title": "Imágenes con etiquetas",
     "elevationLayers": [
       {
         "id": "worldElevation",
