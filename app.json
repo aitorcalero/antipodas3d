@@ -1,0 +1,201 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-12-01T14:05:35.679Z",
+  "item": {
+    "title": "Antípodas 3D / Antipodes 3D",
+    "subtitle": "Dos puntos opuestos, una Tierra / Two opposite points, one Earth"
+  },
+  "map": {
+    "type": "webscene",
+    "path": "./scene.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "immersive",
+    "showHeader": true,
+    "theme": {
+      "mode": "dark",
+      "accent": "default",
+      "design": {
+        "schemaVersion": 1,
+        "id": "survey",
+        "name": "Survey",
+        "source": {
+          "kind": "built-in"
+        },
+        "sourceSha256": "18fa3c84d942834497017325f19766580bbca71f03ddfc98474722bcc1020f1e",
+        "guidance": "# Survey\n\n## Overview\n\nFor apps about terrain and three dimensions: lidar, point clouds, elevation, site surveys, mining, construction progress and 3D scenes. The reader inspects a place precisely. Technical and quiet, with one bright signal for what was found.\n\n## Colors\n\nBlue-black surfaces with pale steel text and one lime in dark mode. Light mode is cool grey paper with a deep moss accent, a blue-black header and lime figures on it. Lime marks the finding and the selection, never a large area.\n\n## Typography\n\nOne sans, with the app title and the figures large and light. Panel and block titles are small capitals. State a measurement with its unit and its datum or method. Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor a floating panel of measurements over the scene, leaving the terrain visible for inspection.\n\n## Elevation & Depth\n\nHairline frames and no shadow in a docked layout. Floating panels are translucent with a blur, so the scene stays present behind them.\n\n## Shapes\n\nSmall corners on panels and blocks; chips stay fully round.\n\n## Components\n\n- **KPI:** measured quantities with units: area, volume, elevation range, point density.\n- **List:** survey areas, flights or features, with the date or the measure as the subtitle; `places` moves the camera between them.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nImagery or a dark gray basemap, and a Web Scene where height matters. Keep overlays thin so the surface reads.\n\n## Do's and Don'ts\n\n- Do let the scene fill the page.\n- Do give each measure its unit and method.\n- Don't fill a panel with lime.\n- Don't cover the terrain with opaque panels.",
+        "tokens": {
+          "light": {
+            "background": "#eef2f3",
+            "surface": "#f9fbfb",
+            "surfaceRaised": "#e1e7e9",
+            "foreground": "#0a1216",
+            "foregroundMuted": "#48555d",
+            "border": "#c5cfd4",
+            "accent": "#456b00",
+            "accentHover": "#3d5e00",
+            "accentActive": "#345100",
+            "accentLabel": "#ffffff",
+            "chrome": "#04090c",
+            "chromeText": "#ebeff2",
+            "chromeAccent": "#bcf053"
+          },
+          "dark": {
+            "background": "#04090c",
+            "surface": "#091015",
+            "surfaceRaised": "#111a1f",
+            "foreground": "#ebeff2",
+            "foregroundMuted": "#89949a",
+            "border": "#2a3439",
+            "accent": "#bcf053",
+            "accentHover": "#c4f268",
+            "accentActive": "#ccf47c",
+            "accentLabel": "#0f1703"
+          },
+          "typography": {
+            "fontFamily": "\"Segoe UI\", \"Helvetica Neue\", Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+            "bodySize": 13,
+            "headingSize": 15,
+            "titleSize": 30,
+            "lineHeight": 1.45,
+            "titleWeight": 300,
+            "titleLetterSpacing": -0.035
+          },
+          "spacing": {
+            "gap": 10,
+            "padding": 16
+          },
+          "radius": 4,
+          "overlay": {
+            "opacity": 0.88,
+            "blur": 16
+          },
+          "chart": {
+            "light": [
+              "#456b00",
+              "#8160b5",
+              "#aa5f04",
+              "#3377be",
+              "#b4514e",
+              "#098777",
+              "#aa5182",
+              "#687686"
+            ],
+            "dark": [
+              "#bcf053",
+              "#ada3ff",
+              "#94911b",
+              "#59bbfb",
+              "#ed9c55",
+              "#29d5e4",
+              "#f98e88",
+              "#63c98e"
+            ]
+          },
+          "style": {
+            "titles": "caps",
+            "figures": "display"
+          }
+        }
+      }
+    },
+    "layout": {
+      "right": {
+        "hidden": false,
+        "width": "320px",
+        "title": "Antípodas / Antipodes",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "antipodes-controls"
+          },
+          {
+            "type": "customMount",
+            "id": "antipodes-overview",
+            "title": "Localizador 2D / 2D locator"
+          }
+        ]
+      }
+    },
+    "layoutMode": "floating",
+    "widgets": [
+      {
+        "id": "home",
+        "type": "home",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "default-legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "behaviors": [
+      {
+        "id": "antipodes-explorer",
+        "label": "Antipodes explorer · Español / English",
+        "bundlePath": "./runtime/behaviors/antipodes-explorer-7129b2861bcca44d.js",
+        "sourceSha256": "7129b2861bcca44d6ef05178870ac5cf283a11393d95764f689724228dc12a06",
+        "modulePaths": [
+          "esri/Graphic",
+          "esri/geometry/Point",
+          "esri/geometry/support/webMercatorUtils",
+          "esri/intl"
+        ],
+        "config": {
+          "defaultLanguage": "es"
+        },
+        "mounts": [
+          "antipodes-controls",
+          "antipodes-overview"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "pick-antipodes",
+            "trigger": {
+              "type": "map-click"
+            },
+            "actionId": "antipodes-pick"
+          }
+        ],
+        "installedAt": "2026-12-01T17:04:03.848Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "dce989dc-014e-4b04-ba35-1ff237be2c30",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://www.arcgis.com",
+      "mapId": "output-4a34c3bf-66ff-4ecb-baaa-08813b0398af",
+      "mapName": "New Conversation",
+      "viewMode": "3d",
+      "capturedAt": "2026-12-01T14:08:53.154Z"
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": []
+  }
+}
