@@ -12,12 +12,10 @@
         "layerType": "ArcGISTiledMapServiceLayer"
       },
       {
-        "id": "hybrid-reference-layer",
-        "opacity": 1,
-        "title": "Hybrid Reference Layer",
-        "visibility": true,
-        "layerType": "VectorTileLayer",
-        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/30d6b8271e1849cd9c3042060001f425/resources/styles/root.json",
+        "id": "public-place-labels",
+        "title": "Límites y nombres de lugares / Boundaries and place names",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer",
+        "layerType": "ArcGISTiledMapServiceLayer",
         "isReference": true
       }
     ],
@@ -61,11 +59,10 @@
   "initialState": {
     "environment": {
       "lighting": {
-        "type": "sun",
-        "datetime": 1773549932000
+        "type": "virtual"
       },
       "atmosphereEnabled": true,
-      "starsEnabled": true,
+      "starsEnabled": false,
       "weather": {
         "type": "sunny",
         "cloudCover": 0.5
@@ -78,22 +75,22 @@
             "latestWkid": 3857,
             "wkid": 102100
           },
-          "x": -10909310.098185781,
-          "y": 4420980.559916719,
-          "z": 23999808.14215575
+          "x": -405877.88824874186,
+          "y": 4857311.457077531,
+          "z": 8620497.294094654
         },
         "heading": 0,
-        "tilt": 0.10496932128192583
+        "tilt": 0.21264954456527865
       },
       "targetGeometry": {
         "spatialReference": {
           "latestWkid": 3857,
           "wkid": 102100
         },
-        "xmin": -20928064.269580048,
-        "ymin": -19117514.249277584,
-        "xmax": -890555.9267911447,
-        "ymax": 28069685.75473277
+        "xmin": -4839831.114884037,
+        "ymin": 799023.7844576016,
+        "xmax": 4028075.3383865673,
+        "ymax": 8999235.665317427
       }
     }
   }
